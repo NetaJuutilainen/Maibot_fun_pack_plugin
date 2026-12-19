@@ -2,15 +2,15 @@
 
   <!-- Hero Banner (亮/暗色主题自适应) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/assets/readme/hero-night.svg">
-    <img src="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/assets/readme/hero-day.svg" alt="麦麦小工具合集 · MaiBot Fun Pack" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/assets/readme/hero-night.svg">
+    <img src="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/assets/readme/hero-day.svg" alt="麦麦小工具合集 · MaiBot Fun Pack" width="100%">
   </picture>
 
   <br/>
 
   <!-- Badges -->
   <p>
-    <img src="https://img.shields.io/badge/Version-1.7.2-dc2626?style=flat-square&labelColor=1e293b" alt="Version 1.7.2">
+    <img src="https://img.shields.io/badge/Version-1.7.3-dc2626?style=flat-square&labelColor=1e293b" alt="Version 1.7.3">
     <img src="https://img.shields.io/badge/MaiBot-%3E%3D1.3.0-f59e0b?style=flat-square&labelColor=1e293b" alt="MaiBot >= 1.3.0">
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square&labelColor=1e293b" alt="License: MIT"></a>
     <img src="https://img.shields.io/github/stars/NetaJuutilainen/Maibot_fun_pack_plugin?label=Stars&color=eab308&style=flat-square&labelColor=1e293b" alt="Stars">
@@ -20,7 +20,7 @@
   <p>
     <b>麦爹的娱乐功能合集</b> —— 喜报 / 悲报 · 传统锦旗 · 一言 · 答案之书 · 今天吃什么 · 早晚安 · 今日宜忌 · 群友语录<br/>
     同时支持群聊指令与 <b>麦麦自主调用的 LLM 工具</b>，开箱即用、模块独立开关、支持群号黑白名单<br/>
-    <sub>部分功能移植自 <a href="https://github.com/Soulter/astrbot_plugin_essential">astrbot_plugin_essential</a>（Soulter / FateTrial）并针对 MaiBot 重构 · 当前版本 <b>1.7.2</b></sub>
+    <sub>部分功能移植自 <a href="https://github.com/Soulter/astrbot_plugin_essential">astrbot_plugin_essential</a>（Soulter / FateTrial）并针对 MaiBot 重构 · 当前版本 <b>1.7.3</b></sub>
   </p>
 
   <!-- Quick Navigation -->
@@ -46,17 +46,17 @@
 
 | 喜报 | 悲报 |
 |:---:|:---:|
-| <a href="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/congrats.jpg"><img src="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/congrats.jpg" width="380" alt="喜报示例"></a> | <a href="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/uncongrats.jpg"><img src="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/uncongrats.jpg" width="380" alt="悲报示例"></a> |
+| <a href="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/congrats.jpg"><img src="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/congrats.jpg" width="380" alt="喜报示例"></a> | <a href="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/uncongrats.jpg"><img src="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/uncongrats.jpg" width="380" alt="悲报示例"></a> |
 | `/喜报 麦麦小工具合集 v1.4.0 正式上线，新增锦旗图片生成！` | `/悲报 群主跑路，摸鱼大业无人主持` |
 
 | 传统锦旗 | 今日宜忌（每日黄历） |
 |:---:|:---:|
-| <a href="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/jinqi.jpg"><img src="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/jinqi.jpg" width="380" alt="锦旗示例"></a> | <a href="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/almanac.jpg"><img src="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/almanac.jpg" width="380" alt="今日宜忌示例"></a> |
+| <a href="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/jinqi.jpg"><img src="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/jinqi.jpg" width="380" alt="锦旗示例"></a> | <a href="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/almanac.jpg"><img src="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/almanac.jpg" width="380" alt="今日宜忌示例"></a> |
 | `/锦旗 助人为乐 情暖人心 \| 赠：麦麦 \| 全体群友` | 真实农历冲煞 · 十二时辰吉凶 · 满运盖「百无禁忌」章 |
 
 | 文字语录（默认黑白头像） | 文字语录（彩色头像） |
 |:---:|:---:|
-| <a href="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/quote_bw.jpg"><img src="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/quote_bw.jpg" width="380" alt="文字语录黑白示例"></a> | <a href="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/quote_color.jpg"><img src="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/quote_color.jpg" width="380" alt="文字语录彩色示例"></a> |
+| <a href="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/quote_bw.jpg"><img src="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/quote_bw.jpg" width="380" alt="文字语录黑白示例"></a> | <a href="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/quote_color.jpg"><img src="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_fun_pack_plugin@main/docs/images/quote_color.jpg" width="380" alt="文字语录彩色示例"></a> |
 | 回复纯文字发送 `/投稿语录`：多段落自适应字号 + 暖金色大引号 | 支持切换彩色头像与点分日期，入库并即时回发一次 |
 
 ---
@@ -244,6 +244,7 @@
 
 | 版本 | 日期 | 更新内容 |
 |---|---|---|
+| **1.7.3** | 2026-12-19 | **修复 README 头图与预览图裂图**：图床全面迁移至 `cdn.jsdelivr.net` 正源，优化亮暗双色头图 SVG 去重瘦身（~322 KB → ~163 KB，无损保留透明通道）；无代码逻辑变更 |
 | **1.7.2** | 2026-11-25 | **修复文字语录 Emoji 渲染为豆腐块**：内置 `assets/NotoColorEmoji.ttf`（Google Noto Color Emoji，OFL 1.1），支持正文与昵称彩色 Emoji 混排及复合序列（ZWJ / 肤色 / 国旗 / 键帽） |
 | **1.7.1** | 2026-11-24 | **修复文字语录头像下载分片截断 bug**（改用 `iter_chunked` 读满至 EOF，解决高清 QQ 头像被截断降级为首字图）；**新增 `/删语录` 命令**（支持回复图片/原消息删除及 `/删语录 最新`，并新增 `[quotes].delete_admin_users` 管理员配置） |
 | **1.7.0** | 2026-11-24 | **文字版群友语录自动生图**：`/投稿语录` 回复纯文字消息时自动拉取头像生成 MakeItAQuote 风格名言卡片（暖金色大引号、自适应正文字号、超长昵称完整换行）、收进语录库并立即发送一次；新增 `[quotes] text_quote_avatar_style`（`bw`/`color`）与 `text_quote_date_style`（`chinese`/`dot`/`none`）配置；新增 `chat.get_avatar` 能力声明；`sdk.max_version` 扩至 `2.23.99` |
@@ -277,7 +278,7 @@
     <td align="center" width="50%">
       <br/>
       <b>🐧 QQ 交流与插件测试群</b><br/><br/>
-      <img src="https://cdn.jsdmirror.com/gh/NetaJuutilainen/Maibot_plugin_qq_group_daily_analysis@main/assets/readme/qq-group-qr.webp" width="210" alt="QQ 交流与插件测试群 556461602"><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/NetaJuutilainen/Maibot_plugin_qq_group_daily_analysis@main/assets/readme/qq-group-qr.webp" width="210" alt="QQ 交流与插件测试群 556461602"><br/><br/>
       群号：<code>556461602</code><br/>
       <sub>插件使用交流 · 新功能许愿 · 新版合成测试体验</sub>
       <br/><br/>

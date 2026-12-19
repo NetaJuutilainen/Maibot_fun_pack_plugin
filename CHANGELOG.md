@@ -7,6 +7,15 @@
 
 ---
 
+## [1.7.3] - 2026-12-19
+
+### 修复与优化
+
+- **修复 README 头图与预览图在 GitHub 及插件市场的裂图问题**：README 内全部图片与预览链接（15 处）由 `cdn.jsdmirror.com` 迁移至 `cdn.jsdelivr.net` 正源。
+- **头图 SVG 去重瘦身**：移除 `assets/readme/hero-day.svg` 与 `hero-night.svg` 内重复嵌入的 base64 PNG 属性并无损优化（321.9 KB → 163.5 KB，保留完整透明通道）；无代码逻辑变更。
+
+---
+
 ## [1.7.2] - 2026-11-25
 
 ### 修复

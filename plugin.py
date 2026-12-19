@@ -111,7 +111,7 @@ _render_quote = _load_sibling_module("essential_render_quote")
 render_quote_card = _render_quote.render_quote_card
 format_quote_date = _render_quote.format_quote_date
 
-SUPPORTED_CONFIG_VERSION = "1.7.2"  # 与 manifest version 保持同步
+SUPPORTED_CONFIG_VERSION = "1.7.3"  # 与 manifest version 保持同步
 
 TZ8 = datetime.timezone(datetime.timedelta(hours=8))
 TIME_FMT = "%Y-%m-%d %H:%M:%S"
